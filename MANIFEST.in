@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include erpbee_tools *.css
+recursive-include erpbee_tools *.csv
+recursive-include erpbee_tools *.html
+recursive-include erpbee_tools *.ico
+recursive-include erpbee_tools *.js
+recursive-include erpbee_tools *.json
+recursive-include erpbee_tools *.md
+recursive-include erpbee_tools *.png
+recursive-include erpbee_tools *.py
+recursive-include erpbee_tools *.svg
+recursive-include erpbee_tools *.txt
+recursive-exclude erpbee_tools *.pyc
